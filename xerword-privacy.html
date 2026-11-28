@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#090a10">
+    <meta name="description" content="Privacy Policy for Xerword — Lock-Screen Vocabulary & Offline SRS by Rooter Comp.">
+    <title>Privacy Policy — Xerword | Rooter Comp.</title>
+    <link rel="icon" href="/images/xerword-icon.png" type="image/png">
+    <link rel="canonical" href="https://rootercomp.github.io/xerword-privacy.html">
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body data-theme="xerword">
+    <header class="site-header">
+        <div class="nav-wrap">
+            <a class="brand" href="/" aria-label="Rooter Comp. home">
+                <img class="brand-logo" src="/images/logo.png" alt="">
+                <span class="brand-copy"><span class="brand-name">Rooter Comp.</span><span class="brand-caption">Independent App Studio</span></span>
+            </a>
+            <nav class="site-nav" aria-label="Main navigation">
+                <a href="/">All Apps</a>
+                <a href="/xerword.html">Xerword</a>
+                <a href="/xerword-terms.html">Terms</a>
+                <a href="/xerword-delete-account.html">Delete Account</a>
+                <a class="nav-cta" href="mailto:rootercomp@gmail.com">Contact ↗</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container page-main">
+        <div class="page-intro">
+            <span class="eyebrow">Privacy Policy</span>
+            <h1>Xerword Privacy Policy</h1>
+            <p>This Privacy Policy explains how Rooter Comp. collects, uses, stores, and protects information when you use Xerword on Android and iOS.</p>
+        </div>
+        <nav class="policy-return" aria-label="Page navigation">
+            <a class="return-primary" href="/xerword.html">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6M9 12h12"></path></svg>
+                Back to Xerword
+            </a>
+            <a href="/xerword-terms.html">Terms of Use (EULA)</a>
+            <a href="/xerword-delete-account.html">Account &amp; Data Deletion</a>
+            <a href="/privacy.html">All Legal Documents</a>
+        </nav>
+        <dl class="policy-meta">
+            <div><dt>Application</dt><dd>Xerword</dd></div>
+            <div><dt>Bundle / Package</dt><dd>com.rootercomp.xerword</dd></div>
+            <div><dt>Developer</dt><dd>Rooter Comp.</dd></div>
+            <div><dt>Contact</dt><dd>rootercomp@gmail.com</dd></div>
+        </dl>
+        <div class="policy-layout">
+            <aside class="toc" aria-label="Table of contents">
+                <h2>Contents</h2>
+                <ol>
+                    <li><a href="#overview">01. Overview</a></li>
+                    <li><a href="#account">02. Account &amp; Sign-In</a></li>
+                    <li><a href="#study-data">03. Study Data &amp; Sync</a></li>
+                    <li><a href="#purchases">04. Subscriptions</a></li>
+                    <li><a href="#ads">05. Advertising &amp; Consent</a></li>
+                    <li><a href="#diagnostics">06. Diagnostics &amp; Analytics</a></li>
+                    <li><a href="#deletion">07. Data Retention &amp; Deletion</a></li>
+                    <li><a href="#security">08. Security &amp; Children</a></li>
+                    <li><a href="#contact">09. Contact</a></li>
+                </ol>
+            </aside>
+            <article class="policy-content">
+                <section class="policy-section" id="overview">
+                    <h2><span>01</span> Overview</h2>
+                    <p><strong>Rooter Comp.</strong> ("we", "us", or "our") develops and operates <strong>Xerword</strong> (the "App"), an offline-first vocabulary learning application with home-screen and lock-screen widgets for Android and iOS.</p>
+                    <p>We collect only the minimum data needed to authenticate your account, synchronize your learning progress across devices, verify optional subscriptions, display ads on the free tier, and maintain app stability. We never sell your personal information.</p>
+                </section>
+
+                <section class="policy-section" id="account">
+                    <h2><span>02</span> Account &amp; Sign-In Information</h2>
+                    <p>Xerword requires sign-in via <strong>Google Sign-In</strong> or <strong>Sign in with Apple</strong> (powered by Google Firebase Authentication) so your vocabulary progress stays tied to your account across devices.</p>
+                    <ul>
+                        <li><strong>Identifiers processed:</strong> Firebase user ID (UID), email address (including Apple Private Relay addresses if chosen), display name, and sign-in provider identifier.</li>
+                        <li><strong>Messaging installation ID:</strong> Stored on your user profile solely to support account-bound service configuration; we do not send unsolicited marketing notifications. Study reminders and word-drop notifications are scheduled locally on your device.</li>
+                    </ul>
+                </section>
+
+                <section class="policy-section" id="study-data">
+                    <h2><span>03</span> Study Progress, Widgets &amp; Cloud Sync</h2>
+                    <p>Your spaced-repetition (SM-2) review states, CEFR level, learning/meaning language preferences, daily streak, widget display preferences, and monthly quiz scores are stored locally on your device in SQLite and platform preferences (including iOS App Group storage shared strictly between the Xerword app and its widget extension).</p>
+                    <p>When online, your progress records and quiz results are synchronized over HTTPS to Google Cloud Firestore under your isolated user path (<code>/users/{uid}</code>) so you can seamlessly resume on another device. Optional over-the-air (OTA) vocabulary pack updates download read-only word lists over HTTPS and do not transmit personal data.</p>
+                </section>
+
+                <section class="policy-section" id="purchases">
+                    <h2><span>04</span> Subscriptions &amp; Purchases</h2>
+                    <p>Xerword offers optional auto-renewing subscriptions (<strong>Xerword Membership</strong> — Monthly and Yearly) processed directly by <strong>Google Play Billing</strong> on Android and <strong>Apple App Store (StoreKit)</strong> on iOS. We never receive or store your credit card or payment instrument details.</p>
+                    <p>To verify active entitlement and handle renewals, upgrades, or refunds, our backend (Google Cloud Functions) validates purchase tokens or signed App Store transaction JWS receipts with Google Play / Apple servers and records your subscription status on your profile. Verified entitlement state is cached in encrypted device storage (Android Keystore / iOS Keychain) for up to 7 days for offline access.</p>
+                </section>
+
+                <section class="policy-section" id="ads">
+                    <h2><span>05</span> Advertising &amp; Privacy Choices (EEA/UK)</h2>
+                    <p>On the free tier, Xerword displays ads served by <strong>Google AdMob</strong>. AdMob may process device identifiers (such as Advertising ID / IDFA where permitted), coarse IP-based region, device diagnostics, and ad interaction events to serve, cap, and measure advertisements. Active Xerword Membership subscribers are not shown ads.</p>
+                    <p>For users in the European Economic Area (EEA), the United Kingdom, and other applicable jurisdictions, Xerword presents Google's User Messaging Platform (UMP) consent form before requesting ads. You can review or withdraw your advertising consent at any time inside the App under <strong>Settings → Ad privacy choices</strong>.</p>
+                    <ul>
+                        <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></li>
+                        <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Privacy and Security</a></li>
+                        <li><a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer">Apple Privacy Policy</a></li>
+                    </ul>
+                </section>
+
+                <section class="policy-section" id="diagnostics">
+                    <h2><span>06</span> Crash Reporting &amp; PII-Free Analytics</h2>
+                    <p>We use <strong>Firebase Crashlytics</strong> to diagnose crashes and <strong>Google Analytics for Firebase</strong> to understand aggregate feature reliability (such as session completion, quiz completion, widget opens, and sync/auth error rates). Analytics events are strictly designed without personally identifiable information (PII) and do not log specific words you study.</p>
+                </section>
+
+                <section class="policy-section" id="deletion">
+                    <h2><span>07</span> Data Retention &amp; Account Deletion</h2>
+                    <p>We retain your account profile and synced study progress for as long as your account remains active. You can permanently delete your Xerword account and associated cloud/local data at any time:</p>
+                    <ul>
+                        <li><strong>Inside the App (instant):</strong> Open <strong>Xerword → Settings → Delete account</strong> and confirm. This deletes your Firebase Authentication account, Cloud Firestore profile, synced word progress, quiz records, subscription token links, and local device study data.</li>
+                        <li><strong>Via Web / Email:</strong> If you have already uninstalled the App, follow the instructions on our <a href="/xerword-delete-account.html">Account &amp; Data Deletion page</a> or email <a href="mailto:rootercomp@gmail.com">rootercomp@gmail.com</a>.</li>
+                    </ul>
+                    <p>Note: Deleting your Xerword account does not automatically cancel an active billing subscription with Apple or Google. Please manage or cancel active subscriptions in your App Store or Google Play account settings.</p>
+                </section>
+
+                <section class="policy-section" id="security">
+                    <h2><span>08</span> Security &amp; Children's Privacy</h2>
+                    <p>All network communication uses HTTPS/TLS encryption, cleartext traffic is disabled, and OS cloud auto-backup of local app databases is disabled to prevent unencrypted cross-device leakage. While we apply industry-standard safeguards, no method of electronic storage or transmission is 100% infallible.</p>
+                    <p>Xerword is intended for a general audience (13+) and is not directed to children under 13. We do not knowingly collect personal information from children under 13.</p>
+                </section>
+
+                <section class="policy-section" id="contact">
+                    <h2><span>09</span> Changes &amp; Contact</h2>
+                    <p>We may update this Privacy Policy to reflect product, legal, or operational changes. Updates will be posted at this URL with a revised effective date.</p>
+                    <p><strong>Effective date:</strong> November 28, 2026</p>
+                    <p>For privacy inquiries, data access, or deletion requests, contact <strong>Rooter Comp.</strong> at <a href="mailto:rootercomp@gmail.com">rootercomp@gmail.com</a>.</p>
+                </section>
+
+                <aside class="policy-contact">
+                    <strong>Need help with your data or privacy?</strong>
+                    <p>Write to us at <a href="mailto:rootercomp@gmail.com">rootercomp@gmail.com</a> or visit <a href="/xerword-delete-account.html">Account &amp; Data Deletion</a>.</p>
+                </aside>
+            </article>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-wrap">
+            <div class="footer-bottom" style="padding-top:0;">
+                <span><strong>Xerword</strong> · Rooter Comp.</span>
+                <div style="display:flex;gap:18px;flex-wrap:wrap;">
+                    <a href="/">Home</a>
+                    <a href="/xerword.html">App Page</a>
+                    <a href="/xerword-terms.html">Terms of Use</a>
+                    <a href="/xerword-delete-account.html">Delete Account</a>
+                    <a href="mailto:rootercomp@gmail.com">Contact</a>
+                </div>
+                <span>Effective November 28, 2026</span>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
